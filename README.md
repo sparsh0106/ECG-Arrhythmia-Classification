@@ -23,3 +23,15 @@ The notebooks retrieve MIT-BIH records through PhysioNet/WFDB. Review the datase
 ## Important
 
 This is an educational research prototype, not a medical device. It is not validated for diagnosis, treatment, or clinical decision-making.
+
+---
+
+## Additional Documentation
+
+- [`distribution graphs (MIT BIH))/README.md`](distribution%20graphs%20(MIT%20BIH))/README.md) — Guide to per-record beat distribution charts
+
+---
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
